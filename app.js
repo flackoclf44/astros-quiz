@@ -1,857 +1,102 @@
 const QUESTIONS = [
-  {
-    "type": "normal",
-    "difficulty": "Difícil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do processo em que a água passa do estado líquido para o gasoso?",
-    "options": [
-      "Evaporação",
-      "Condensação",
-      "Solidificação",
-      "Fusão"
-    ],
-    "answer": 0,
-    "explanation": "Na evaporação, a água líquida se transforma em vapor."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual destes países tem formato aproximado de uma bota?",
-    "options": [
-      "Chile",
-      "Itália",
-      "Grécia",
-      "Portugal"
-    ],
-    "answer": 1,
-    "explanation": "O território italiano é frequentemente comparado ao formato de uma bota."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o maior órgão do corpo humano?",
-    "options": [
-      "Coração",
-      "Fígado",
-      "Pele",
-      "Pulmão"
-    ],
-    "answer": 2,
-    "explanation": "A pele é o maior órgão do corpo humano."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Em qual esporte se usa uma raquete e uma peteca?",
-    "options": [
-      "Tênis",
-      "Badminton",
-      "Squash",
-      "Tênis de mesa"
-    ],
-    "answer": 1,
-    "explanation": "O badminton é jogado com raquetes e uma peteca."
-  },
+[
   {
     "type": "normal",
     "difficulty": "Fácil",
     "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o coletivo de lobos?",
-    "options": [
-      "Alcateia",
-      "Manada",
-      "Cardume",
-      "Matilha"
-    ],
-    "answer": 0,
-    "explanation": "Alcateia é o coletivo tradicionalmente usado para lobos."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é a moeda oficial do Japão?",
-    "options": [
-      "Won",
-      "Yuan",
-      "Iene",
-      "Rúpia"
-    ],
-    "answer": 2,
-    "explanation": "A moeda japonesa é o iene."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual destes materiais é atraído por um ímã comum?",
-    "options": [
-      "Madeira",
-      "Plástico",
-      "Ferro",
-      "Vidro"
-    ],
-    "answer": 2,
-    "explanation": "O ferro é um material ferromagnético."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da linha imaginária que divide a Terra em hemisférios Norte e Sul?",
-    "options": [
-      "Trópico de Câncer",
-      "Meridiano de Greenwich",
-      "Linha do Equador",
-      "Círculo Polar Ártico"
-    ],
-    "answer": 2,
-    "explanation": "A Linha do Equador divide a Terra em hemisférios Norte e Sul."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o idioma oficial mais falado na Argentina?",
-    "options": [
-      "Português",
-      "Espanhol",
-      "Italiano",
-      "Francês"
-    ],
-    "answer": 1,
-    "explanation": "O espanhol é a língua oficial predominante da Argentina."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual destes instrumentos tem teclas, cordas e martelos?",
-    "options": [
-      "Flauta",
-      "Piano",
-      "Violino",
-      "Trompete"
-    ],
-    "answer": 1,
-    "explanation": "No piano, as teclas acionam martelos que golpeiam cordas."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Quantos minutos há em duas horas e meia?",
-    "options": [
-      "120",
-      "130",
-      "150",
-      "180"
-    ],
-    "answer": 2,
-    "explanation": "Duas horas e meia correspondem a 150 minutos."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da estrela mais próxima da Terra?",
-    "options": [
-      "Sirius",
-      "Sol",
-      "Próxima Centauri",
-      "Vega"
-    ],
-    "answer": 1,
-    "explanation": "O Sol é a estrela mais próxima da Terra."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o principal ingrediente do guacamole?",
-    "options": [
-      "Abacate",
-      "Pepino",
-      "Ervilha",
-      "Abobrinha"
-    ],
-    "answer": 0,
-    "explanation": "O guacamole é preparado principalmente com abacate."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Difícil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual animal é conhecido por mudar de cor para se camuflar?",
-    "options": [
-      "Camaleão",
-      "Pinguim",
-      "Capivara",
-      "Panda"
-    ],
-    "answer": 0,
-    "explanation": "Camaleões podem alterar a coloração da pele por comunicação e camuflagem."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Em qual continente fica o Japão?",
-    "options": [
-      "Europa",
-      "África",
-      "Ásia",
-      "Oceania"
-    ],
-    "answer": 2,
-    "explanation": "O Japão é um país insular do leste da Ásia."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome dado ao medo de lugares fechados?",
-    "options": [
-      "Acrofobia",
-      "Aracnofobia",
-      "Claustrofobia",
-      "Agorafobia"
-    ],
-    "answer": 2,
-    "explanation": "Claustrofobia é o medo de espaços fechados ou confinados."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o resultado de 9 ao quadrado?",
-    "options": [
-      "18",
-      "27",
-      "72",
-      "81"
-    ],
-    "answer": 3,
-    "explanation": "Nove ao quadrado é 9 × 9 = 81."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual destes alimentos é produzido pelas abelhas?",
-    "options": [
-      "Leite",
-      "Mel",
-      "Azeite",
-      "Vinagre"
-    ],
-    "answer": 1,
-    "explanation": "As abelhas produzem mel a partir do néctar das flores."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da camada de gases que envolve a Terra?",
-    "options": [
-      "Litosfera",
-      "Atmosfera",
-      "Hidrosfera",
-      "Biosfera"
-    ],
-    "answer": 1,
-    "explanation": "A atmosfera é a camada de gases que envolve o planeta."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Quem pintou a Mona Lisa?",
-    "options": [
-      "Michelangelo",
-      "Leonardo da Vinci",
-      "Van Gogh",
-      "Pablo Picasso"
-    ],
-    "answer": 1,
-    "explanation": "A Mona Lisa foi pintada por Leonardo da Vinci."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual destes países é conhecido pelos moinhos de vento e tulipas?",
-    "options": [
-      "Holanda",
-      "Egito",
-      "México",
-      "Índia"
-    ],
-    "answer": 0,
-    "explanation": "Os Países Baixos são associados culturalmente a tulipas e moinhos de vento."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do aparelho usado para medir terremotos?",
-    "options": [
-      "Anemômetro",
-      "Sismógrafo",
-      "Barômetro",
-      "Altímetro"
-    ],
-    "answer": 1,
-    "explanation": "Sismógrafos registram os movimentos do solo causados por terremotos."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é a capital de Portugal?",
-    "options": [
-      "Porto",
-      "Coimbra",
-      "Lisboa",
-      "Faro"
-    ],
-    "answer": 2,
-    "explanation": "Lisboa é a capital portuguesa."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o animal símbolo da WWF?",
-    "options": [
-      "Urso-polar",
-      "Panda-gigante",
-      "Leão",
-      "Tigre"
-    ],
-    "answer": 1,
-    "explanation": "O panda-gigante é o símbolo mais conhecido da organização WWF."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do fenômeno em que a Lua fica entre a Terra e o Sol?",
-    "options": [
-      "Eclipse lunar",
-      "Eclipse solar",
-      "Solstício",
-      "Equinócio"
-    ],
-    "answer": 1,
-    "explanation": "No eclipse solar, a Lua passa entre a Terra e o Sol."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é a capital do estado de Pernambuco?",
-    "options": [
-      "Natal",
-      "João Pessoa",
-      "Recife",
-      "Maceió"
-    ],
-    "answer": 2,
-    "explanation": "Recife é a capital de Pernambuco."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Difícil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da estrutura que permite aos peixes respirar na água?",
-    "options": [
-      "Pulmões",
-      "Brânquias",
-      "Escamas",
-      "Nadadeiras"
-    ],
-    "answer": 1,
-    "explanation": "As brânquias retiram oxigênio dissolvido na água."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual destes gêneros literários costuma contar histórias de mistério e investigação?",
-    "options": [
-      "Suspense policial",
-      "Épico",
-      "Lírico",
-      "Autoajuda"
-    ],
-    "answer": 0,
-    "explanation": "O suspense policial costuma girar em torno de crimes, pistas e investigação."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é a fórmula química da água?",
-    "options": [
-      "CO2",
-      "H2O",
-      "O2",
-      "NaCl"
-    ],
-    "answer": 1,
-    "explanation": "Uma molécula de água é formada por dois átomos de hidrogênio e um de oxigênio."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da famosa torre inclinada localizada na Itália?",
-    "options": [
-      "Torre Eiffel",
-      "Torre de Pisa",
-      "Big Ben",
-      "Torre de Belém"
-    ],
-    "answer": 1,
-    "explanation": "A Torre de Pisa é famosa por sua inclinação."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o maior deserto quente do mundo?",
-    "options": [
-      "Deserto de Gobi",
-      "Saara",
-      "Atacama",
-      "Kalahari"
-    ],
-    "answer": 1,
-    "explanation": "O Saara é o maior deserto quente do planeta."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Em qual modalidade olímpica se compete na trave de equilíbrio?",
-    "options": [
-      "Ginástica artística",
-      "Esgrima",
-      "Judô",
-      "Remo"
-    ],
-    "answer": 0,
-    "explanation": "A trave é um dos aparelhos da ginástica artística feminina."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da galáxia onde está o Sistema Solar?",
-    "options": [
-      "Andrômeda",
-      "Via Láctea",
-      "Galáxia do Cata-vento",
-      "Olho Negro"
-    ],
-    "answer": 1,
-    "explanation": "O Sistema Solar está localizado na Via Láctea."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o principal gás presente no ar da atmosfera terrestre?",
-    "options": [
-      "Oxigênio",
-      "Nitrogênio",
-      "Gás carbônico",
-      "Hidrogênio"
-    ],
-    "answer": 1,
-    "explanation": "O nitrogênio representa cerca de 78% do ar seco."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual país presenteou os Estados Unidos com a Estátua da Liberdade?",
-    "options": [
-      "Reino Unido",
-      "França",
-      "Espanha",
-      "Alemanha"
-    ],
-    "answer": 1,
-    "explanation": "A França ofereceu a Estátua da Liberdade aos Estados Unidos."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é a capital do Canadá?",
-    "options": [
-      "Toronto",
-      "Vancouver",
-      "Ottawa",
-      "Montreal"
-    ],
-    "answer": 2,
-    "explanation": "Ottawa é a capital do Canadá."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual parte da planta absorve água e sais minerais do solo?",
-    "options": [
-      "Flor",
-      "Folha",
-      "Raiz",
-      "Fruto"
-    ],
-    "answer": 2,
-    "explanation": "As raízes absorvem água e sais minerais e ajudam a fixar a planta."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual destes animais é um marsupial?",
-    "options": [
-      "Leão",
-      "Canguru",
-      "Cavalo",
-      "Rinoceronte"
-    ],
-    "answer": 1,
-    "explanation": "Cangurus são marsupiais; as fêmeas possuem bolsa onde o filhote completa o desenvolvimento."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da ciência que estuda os fósseis?",
-    "options": [
-      "Astronomia",
-      "Paleontologia",
-      "Ecologia",
-      "Geologia marinha"
-    ],
-    "answer": 1,
-    "explanation": "A paleontologia estuda os seres vivos do passado por meio de fósseis."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Difícil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o ponto cardeal oposto ao oeste?",
-    "options": [
-      "Norte",
-      "Sul",
-      "Leste",
-      "Noroeste"
-    ],
-    "answer": 2,
-    "explanation": "Leste é o ponto cardeal oposto ao oeste."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Em qual país fica a cidade de Marrakech?",
-    "options": [
-      "Marrocos",
-      "Turquia",
-      "Líbano",
-      "Tunísia"
-    ],
-    "answer": 0,
-    "explanation": "Marrakech é uma cidade do Marrocos."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da famosa escola de magia frequentada por Harry Potter?",
-    "options": [
-      "Nárnia",
-      "Hogwarts",
-      "Ilvermorny",
-      "Beauxbatons"
-    ],
-    "answer": 1,
-    "explanation": "Harry Potter estuda na Escola de Magia e Bruxaria de Hogwarts."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual personagem da mitologia grega tinha serpentes no lugar dos cabelos?",
-    "options": [
-      "Afrodite",
-      "Medusa",
-      "Atena",
-      "Ícaro"
-    ],
-    "answer": 1,
-    "explanation": "Medusa é uma das Górgonas, representada com serpentes no cabelo."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é a unidade usada para medir a intensidade da corrente elétrica?",
-    "options": [
-      "Volt",
-      "Watt",
-      "Ampere",
-      "Ohm"
-    ],
-    "answer": 2,
-    "explanation": "A corrente elétrica é medida em ampères."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do processo de passagem do estado sólido diretamente para o gasoso?",
-    "options": [
-      "Fusão",
-      "Sublimação",
-      "Condensação",
-      "Solidificação"
-    ],
-    "answer": 1,
-    "explanation": "Na sublimação, uma substância passa do sólido para o gasoso sem virar líquido."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual destes países tem como capital Reykjavik?",
-    "options": [
-      "Noruega",
-      "Islândia",
-      "Finlândia",
-      "Dinamarca"
-    ],
-    "answer": 1,
-    "explanation": "Reykjavik é a capital da Islândia."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do osso que protege o cérebro?",
-    "options": [
-      "Fêmur",
-      "Crânio",
-      "Esterno",
-      "Rádio"
-    ],
-    "answer": 1,
-    "explanation": "O crânio envolve e protege o cérebro."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da competição internacional de clubes de futebol organizada pela UEFA?",
-    "options": [
-      "Libertadores",
-      "Champions League",
-      "Copa América",
-      "Eurocopa"
-    ],
-    "answer": 1,
-    "explanation": "A UEFA Champions League é a principal competição europeia de clubes."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do cientista associado à teoria da relatividade?",
-    "options": [
-      "Isaac Newton",
-      "Albert Einstein",
-      "Galileu Galilei",
-      "Nikola Tesla"
-    ],
-    "answer": 1,
-    "explanation": "Albert Einstein desenvolveu as teorias da relatividade especial e geral."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da região do Brasil conhecida pela produção de vinho na Serra Gaúcha?",
-    "options": [
-      "Vale dos Vinhedos",
-      "Vale do Jequitinhonha",
-      "Pantanal",
-      "Jalapão"
-    ],
-    "answer": 0,
-    "explanation": "O Vale dos Vinhedos, no Rio Grande do Sul, é uma região vitivinícola conhecida."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é a capital da Coreia do Sul?",
-    "options": [
-      "Busan",
-      "Seul",
-      "Tóquio",
-      "Pequim"
-    ],
-    "answer": 1,
-    "explanation": "Seul é a capital da Coreia do Sul."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do triângulo que tem os três lados iguais?",
-    "options": [
-      "Escaleno",
-      "Isósceles",
-      "Equilátero",
-      "Retângulo"
-    ],
-    "answer": 2,
-    "explanation": "Um triângulo equilátero possui três lados iguais."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Difícil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual destes animais é famoso por construir represas?",
-    "options": [
-      "Lontra",
-      "Castor",
-      "Furão",
-      "Texugo"
-    ],
-    "answer": 1,
-    "explanation": "Castores derrubam árvores e constroem represas e tocas."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do movimento da Terra ao redor do próprio eixo?",
-    "options": [
-      "Translação",
-      "Rotação",
-      "Precessão",
-      "Revolução lunar"
-    ],
-    "answer": 1,
-    "explanation": "A rotação da Terra causa a alternância entre dia e noite."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do primeiro livro da saga 'O Senhor dos Anéis'?",
-    "options": [
-      "As Duas Torres",
-      "O Retorno do Rei",
-      "A Sociedade do Anel",
-      "O Hobbit"
-    ],
-    "answer": 2,
-    "explanation": "A Sociedade do Anel é o primeiro volume de O Senhor dos Anéis."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do maior satélite natural de Saturno?",
-    "options": [
-      "Europa",
-      "Titã",
-      "Io",
-      "Fobos"
-    ],
-    "answer": 1,
-    "explanation": "Titã é a maior lua de Saturno e tem uma atmosfera densa."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual país tem a cidade de Barcelona?",
-    "options": [
-      "Portugal",
-      "Espanha",
-      "Itália",
-      "França"
-    ],
-    "answer": 1,
-    "explanation": "Barcelona fica na região da Catalunha, na Espanha."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é a principal função das hemácias no sangue?",
-    "options": [
-      "Combater vírus",
-      "Transportar oxigênio",
-      "Produzir hormônios",
-      "Coagular o sangue"
-    ],
-    "answer": 1,
-    "explanation": "As hemácias transportam oxigênio por meio da hemoglobina."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do instrumento usado para observar objetos muito pequenos?",
+    "question": "Qual instrumento é usado para observar objetos muito distantes no espaço?",
     "options": [
       "Telescópio",
       "Microscópio",
       "Periscópio",
-      "Binóculo"
+      "Binóculo de teatro"
     ],
-    "answer": 1,
-    "explanation": "O microscópio amplia estruturas pequenas demais para serem vistas a olho nu."
+    "answer": 0,
+    "explanation": "O telescópio coleta luz e permite observar astros distantes."
   },
   {
     "type": "normal",
     "difficulty": "Média",
     "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é a capital do estado do Ceará?",
+    "question": "Qual é o nome do ponto mais profundo conhecido dos oceanos?",
     "options": [
-      "Teresina",
-      "Fortaleza",
-      "São Luís",
-      "Aracaju"
+      "Fossa das Marianas",
+      "Fossa de Java",
+      "Mar Morto",
+      "Grande Barreira de Corais"
+    ],
+    "answer": 0,
+    "explanation": "A Fossa das Marianas, no Pacífico, abriga o Challenger Deep."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Que elemento químico tem o símbolo Au?",
+    "options": [
+      "Prata",
+      "Ouro",
+      "Alumínio",
+      "Cobre"
     ],
     "answer": 1,
-    "explanation": "Fortaleza é a capital do Ceará."
+    "explanation": "Au vem do latim aurum, que significa ouro."
   },
   {
     "type": "normal",
     "difficulty": "Fácil",
     "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do estilo arquitetônico associado a arcos ogivais e grandes vitrais?",
+    "question": "Qual é o maior planeta anão reconhecido no Sistema Solar?",
     "options": [
-      "Gótico",
-      "Barroco",
-      "Neoclássico",
-      "Art déco"
+      "Ceres",
+      "Plutão",
+      "Éris",
+      "Haumea"
     ],
-    "answer": 0,
-    "explanation": "A arquitetura gótica é conhecida por arcos pontiagudos e vitrais."
+    "answer": 1,
+    "explanation": "Plutão é geralmente considerado o maior planeta anão por diâmetro, muito próximo de Éris."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Em que país fica a região histórica de Machu Picchu?",
+    "options": [
+      "Bolívia",
+      "Peru",
+      "Equador",
+      "Colômbia"
+    ],
+    "answer": 1,
+    "explanation": "Machu Picchu é uma antiga cidade inca localizada nos Andes peruanos."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual destes animais é um anfíbio?",
+    "options": [
+      "Tartaruga",
+      "Salamandra",
+      "Lagarto",
+      "Morcego"
+    ],
+    "answer": 1,
+    "explanation": "Salamandras são anfíbios, assim como sapos e rãs."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a capital da Nova Zelândia?",
+    "options": [
+      "Auckland",
+      "Christchurch",
+      "Wellington",
+      "Hamilton"
+    ],
+    "answer": 2,
+    "explanation": "Wellington é a capital neozelandesa."
   },
   {
     "type": "normal",
@@ -869,59 +114,157 @@ const QUESTIONS = [
   },
   {
     "type": "normal",
-    "difficulty": "Média",
+    "difficulty": "Difícil",
     "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do cientista que formulou as leis do movimento e da gravitação universal?",
+    "question": "Como se chama a camada externa sólida da Terra?",
     "options": [
-      "Charles Darwin",
-      "Isaac Newton",
-      "Louis Pasteur",
-      "Gregor Mendel"
-    ],
-    "answer": 1,
-    "explanation": "Isaac Newton formulou as leis clássicas do movimento e a lei da gravitação universal."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do bioma brasileiro conhecido por árvores retorcidas e estação seca bem definida?",
-    "options": [
-      "Pampa",
-      "Caatinga",
-      "Cerrado",
-      "Mata Atlântica"
+      "Núcleo",
+      "Manto",
+      "Crosta",
+      "Magma"
     ],
     "answer": 2,
-    "explanation": "O Cerrado tem vegetação adaptada à estação seca e árvores de troncos retorcidos."
+    "explanation": "A crosta é a camada mais externa da estrutura terrestre."
   },
   {
     "type": "normal",
     "difficulty": "Fácil",
     "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da arte japonesa de dobrar papel?",
+    "question": "Qual artista pintou 'A Noite Estrelada'?",
     "options": [
-      "Ikebana",
-      "Origami",
-      "Haicai",
-      "Bonsai"
+      "Claude Monet",
+      "Vincent van Gogh",
+      "Salvador Dalí",
+      "Edvard Munch"
     ],
     "answer": 1,
-    "explanation": "Origami é a arte de dobrar papel para formar figuras."
+    "explanation": "Van Gogh pintou a obra em 1889."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do processo pelo qual as plantas produzem açúcares usando luz?",
+    "options": [
+      "Fermentação",
+      "Fotossíntese",
+      "Respiração",
+      "Germinação"
+    ],
+    "answer": 1,
+    "explanation": "Na fotossíntese, a energia luminosa é usada para produzir compostos orgânicos."
   },
   {
     "type": "normal",
     "difficulty": "Difícil",
     "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual destes países é atravessado pela Cordilheira dos Andes?",
+    "question": "Qual país tem a cidade de Dubrovnik?",
     "options": [
-      "Chile",
-      "Noruega",
-      "Polônia",
-      "Nigéria"
+      "Croácia",
+      "Albânia",
+      "Romênia",
+      "Eslovênia"
     ],
     "answer": 0,
-    "explanation": "A Cordilheira dos Andes percorre a porção oeste da América do Sul, incluindo o Chile."
+    "explanation": "Dubrovnik é uma cidade costeira da Croácia."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a unidade básica de informação na computação?",
+    "options": [
+      "Byte",
+      "Bit",
+      "Pixel",
+      "Hertz"
+    ],
+    "answer": 1,
+    "explanation": "Um bit pode representar um de dois valores, normalmente 0 ou 1."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da famosa ponte que liga São Francisco ao condado de Marin?",
+    "options": [
+      "Brooklyn Bridge",
+      "Golden Gate Bridge",
+      "Tower Bridge",
+      "Ponte 25 de Abril"
+    ],
+    "answer": 1,
+    "explanation": "A Golden Gate Bridge atravessa o estreito de mesmo nome na Califórnia."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Que órgão do corpo humano produz a bile?",
+    "options": [
+      "Pâncreas",
+      "Estômago",
+      "Fígado",
+      "Baço"
+    ],
+    "answer": 2,
+    "explanation": "O fígado produz a bile, que auxilia na digestão de gorduras."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o idioma predominante no Irã?",
+    "options": [
+      "Árabe",
+      "Turco",
+      "Persa",
+      "Urdu"
+    ],
+    "answer": 2,
+    "explanation": "O persa, também chamado farsi, é a língua oficial do Irã."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Em qual continente está localizado o deserto do Atacama?",
+    "options": [
+      "África",
+      "América do Sul",
+      "Ásia",
+      "Oceania"
+    ],
+    "answer": 1,
+    "explanation": "O Atacama fica principalmente no norte do Chile."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do fenômeno responsável pelas marés principalmente devido à atração da Lua?",
+    "options": [
+      "Efeito estufa",
+      "Gravidade",
+      "Erosão",
+      "Magnetismo"
+    ],
+    "answer": 1,
+    "explanation": "A atração gravitacional da Lua é o principal fator das marés."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual destes países não faz fronteira com o Brasil?",
+    "options": [
+      "Suriname",
+      "Bolívia",
+      "Chile",
+      "Peru"
+    ],
+    "answer": 2,
+    "explanation": "O Chile não faz fronteira com o território brasileiro."
   },
   {
     "type": "normal",
@@ -931,673 +274,1649 @@ const QUESTIONS = [
     "options": [
       "Escala Richter",
       "Escala Celsius",
-      "Escala pH",
+      "Escala de pH",
       "Escala Beaufort"
     ],
     "answer": 2,
-    "explanation": "O pH indica acidez ou alcalinidade de uma solução."
+    "explanation": "O pH indica o grau de acidez ou alcalinidade de uma solução."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Quem escreveu 'Dom Casmurro'?",
+    "options": [
+      "José de Alencar",
+      "Machado de Assis",
+      "Aluísio Azevedo",
+      "Lima Barreto"
+    ],
+    "answer": 1,
+    "explanation": "Dom Casmurro é um romance de Machado de Assis, publicado em 1899."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a principal função das plaquetas no sangue?",
+    "options": [
+      "Transportar oxigênio",
+      "Combater vírus diretamente",
+      "Ajudar na coagulação",
+      "Produzir hormônios"
+    ],
+    "answer": 2,
+    "explanation": "As plaquetas participam da formação de coágulos para conter sangramentos."
   },
   {
     "type": "normal",
     "difficulty": "Média",
     "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da técnica de pintura feita com pequenos pontos de cor?",
+    "question": "Qual país é conhecido por ter a cidade de Petra, esculpida em rocha?",
     "options": [
-      "Pontilhismo",
+      "Jordânia",
+      "Egito",
+      "Israel",
+      "Líbano"
+    ],
+    "answer": 0,
+    "explanation": "Petra é um sítio arqueológico famoso localizado na Jordânia."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da galáxia vizinha da Via Láctea que deverá colidir com ela no futuro distante?",
+    "options": [
+      "Sombrero",
+      "Andrômeda",
+      "Triângulo Austral",
+      "Grande Nuvem de Magalhães"
+    ],
+    "answer": 1,
+    "explanation": "A galáxia de Andrômeda está em rota de aproximação com a Via Láctea."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o maior osso do corpo humano?",
+    "options": [
+      "Úmero",
+      "Tíbia",
+      "Fêmur",
+      "Rádio"
+    ],
+    "answer": 2,
+    "explanation": "O fêmur, na coxa, é o maior e mais resistente osso humano."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Em que país nasceu o compositor Wolfgang Amadeus Mozart?",
+    "options": [
+      "Alemanha",
+      "Áustria",
+      "Suíça",
+      "Itália"
+    ],
+    "answer": 1,
+    "explanation": "Mozart nasceu em Salzburgo, então parte do Arcebispado de Salzburgo."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da linha que une pontos de mesma pressão atmosférica em um mapa meteorológico?",
+    "options": [
+      "Isoterma",
+      "Isoieta",
+      "Isóbara",
+      "Isóbata"
+    ],
+    "answer": 2,
+    "explanation": "Isóbaras conectam locais que apresentam a mesma pressão atmosférica."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual destes animais possui três corações?",
+    "options": [
+      "Tubarão",
+      "Polvo",
+      "Golfinho",
+      "Cavalo-marinho"
+    ],
+    "answer": 1,
+    "explanation": "Polvos têm três corações: dois bombeiam sangue às brânquias e um ao corpo."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a capital da Mongólia?",
+    "options": [
+      "Astana",
+      "Ulan Bator",
+      "Tashkent",
+      "Bishkek"
+    ],
+    "answer": 1,
+    "explanation": "Ulan Bator é a capital e maior cidade da Mongólia."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do movimento artístico associado a Claude Monet?",
+    "options": [
       "Cubismo",
+      "Impressionismo",
       "Surrealismo",
-      "Futurismo"
+      "Barroco"
     ],
-    "answer": 0,
-    "explanation": "O pontilhismo constrói imagens com pequenos pontos de cor."
+    "answer": 1,
+    "explanation": "Monet foi um dos principais nomes do impressionismo."
   },
   {
     "type": "normal",
     "difficulty": "Fácil",
     "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome da camada da Terra localizada entre a crosta e o núcleo?",
+    "question": "Qual é o resultado de 15% de 200?",
     "options": [
-      "Manto",
-      "Atmosfera",
-      "Hidrosfera",
-      "Magnetosfera"
-    ],
-    "answer": 0,
-    "explanation": "O manto fica entre a crosta terrestre e o núcleo."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é o nome do famoso detetive criado por Arthur Conan Doyle?",
-    "options": [
-      "Hercule Poirot",
-      "Sherlock Holmes",
-      "Philip Marlowe",
-      "Sam Spade"
-    ],
-    "answer": 1,
-    "explanation": "Sherlock Holmes é o detetive criado por Arthur Conan Doyle."
-  },
-  {
-    "type": "current",
-    "difficulty": "Difícil",
-    "category": "TIKTOK • 2026",
-    "question": "Na retrospectiva oficial do TikTok Brasil de 2026, qual assunto ficou em primeiro lugar no ranking geral?",
-    "options": [
-      "Carnaval do Rio",
-      "Copa do Mundo FIFA 2026",
-      "GTA VI",
-      "BBB 26"
-    ],
-    "answer": 1,
-    "explanation": "A Copa do Mundo FIFA 2026 liderou o ranking geral brasileiro do TikTok.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
-  },
-  {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "TIKTOK • 2026",
-    "question": "Qual sobremesa com morango foi apontada pelo TikTok como tendência brasileira de 2026?",
-    "options": [
-      "Morango Cravejado",
-      "Morango do Amor 2.0",
-      "Morango Nevado",
-      "Morango Vulcão"
-    ],
-    "answer": 0,
-    "explanation": "Morango Cravejado apareceu no topo das tendências brasileiras do TikTok em 2026.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
-  },
-  {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "TIKTOK • 2026",
-    "question": "Qual jogador norueguês virou personagem de memes brasileiros durante a Copa de 2026?",
-    "options": [
-      "Martin Ødegaard",
-      "Erling Haaland",
-      "Alexander Sørloth",
-      "Oscar Bobb"
-    ],
-    "answer": 1,
-    "explanation": "Erling Haaland foi citado na retrospectiva do TikTok entre os memes esportivos do Brasil.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
-  },
-  {
-    "type": "current",
-    "difficulty": "Fácil",
-    "category": "TIKTOK • 2026",
-    "question": "Qual expressão nostálgica liderou as tendências globais do TikTok em 2026?",
-    "options": [
-      "2016 é o novo 2006",
-      "2026 é o novo 2016",
-      "Anos 90 para sempre",
-      "Volta para 2010"
-    ],
-    "answer": 1,
-    "explanation": "A tendência '2026 é o novo 2016' liderou a lista global do TikTok.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
-  },
-  {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "TIKTOK • 2026",
-    "question": "Qual música de Jeninho e Mariana Fagundes foi apontada como a maior música nacional do TikTok Brasil em 2026?",
-    "options": [
-      "Peão Todo Tatuado",
-      "JETSKI",
-      "Faz Parte de Mim",
-      "Carnívoro"
-    ],
-    "answer": 0,
-    "explanation": "'Peão Todo Tatuado' liderou a lista de músicas nacionais do TikTok no Brasil em 2026.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
-  },
-  {
-    "type": "current",
-    "difficulty": "Difícil",
-    "category": "TIKTOK • 2026",
-    "question": "Qual artista venceu o BBB 26, segundo a retrospectiva do TikTok?",
-    "options": [
-      "Babu Santana",
-      "Ana Paula Renault",
-      "Juliette",
-      "Gil do Vigor"
-    ],
-    "answer": 1,
-    "explanation": "A retrospectiva do TikTok cita Ana Paula Renault como vencedora do BBB 26.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
-  },
-  {
-    "type": "current",
-    "difficulty": "Fácil",
-    "category": "TIKTOK • 2026",
-    "question": "Qual grupo sul-coreano marcou 2026 com o retorno de seus sete integrantes?",
-    "options": [
-      "BLACKPINK",
-      "EXO",
-      "BTS",
-      "Stray Kids"
+      "15",
+      "20",
+      "30",
+      "40"
     ],
     "answer": 2,
-    "explanation": "O retorno do BTS com os sete integrantes foi um dos destaques globais e brasileiros.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
+    "explanation": "15% de 200 equivale a 0,15 × 200 = 30."
   },
   {
-    "type": "current",
+    "type": "normal",
     "difficulty": "Média",
-    "category": "TIKTOK • 2026",
-    "question": "Qual jogo apareceu entre os temas globais em alta do TikTok em 2026?",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o metal líquido à temperatura ambiente, em condições comuns?",
     "options": [
-      "GTA VI",
-      "The Sims 5",
-      "Half-Life 3",
-      "Red Dead Redemption 3"
+      "Mercúrio",
+      "Ferro",
+      "Níquel",
+      "Zinco"
     ],
     "answer": 0,
-    "explanation": "GTA VI apareceu entre os temas globais em alta do TikTok em 2026.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
+    "explanation": "O mercúrio é um metal que permanece líquido em temperatura ambiente."
   },
   {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "TIKTOK • 2026",
-    "question": "Qual filme do universo Marvel aparece entre os destaques de TV e filmes do TikTok Brasil em 2026?",
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do estreito que separa a Europa da África entre Espanha e Marrocos?",
     "options": [
-      "Quarteto Fantástico",
-      "Homem-Aranha: Um Novo Dia",
-      "Vingadores: Guerras Secretas",
-      "Deadpool & Wolverine"
+      "Bósforo",
+      "Gibraltar",
+      "Magalhães",
+      "Bering"
     ],
     "answer": 1,
-    "explanation": "Homem-Aranha: Um Novo Dia aparece no ranking brasileiro de TV e filmes do TikTok em 2026.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
+    "explanation": "O Estreito de Gibraltar liga o Atlântico ao Mediterrâneo."
   },
   {
-    "type": "current",
+    "type": "normal",
     "difficulty": "Fácil",
-    "category": "TIKTOK • 2026",
-    "question": "Qual série aparece entre os destaques de TV e filmes do TikTok Brasil em 2026?",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a função principal dos alvéolos pulmonares?",
     "options": [
-      "The Last of Us",
-      "Stranger Things",
-      "Round 6",
-      "Wandinha"
+      "Produzir muco",
+      "Realizar trocas gasosas",
+      "Filtrar o sangue",
+      "Controlar os batimentos"
     ],
     "answer": 1,
-    "explanation": "Stranger Things está entre os títulos destacados na retrospectiva do TikTok Brasil.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
+    "explanation": "Nos alvéolos ocorre a troca de oxigênio e dióxido de carbono com o sangue."
   },
   {
-    "type": "current",
-    "difficulty": "Difícil",
-    "category": "YOUTUBE • 2026",
-    "question": "Qual anime apareceu entre os temas em alta do YouTube Brasil em 2026?",
-    "options": [
-      "Jujutsu Kaisen",
-      "Dragon Ball Daima",
-      "Bleach",
-      "Spy x Family"
-    ],
-    "answer": 0,
-    "explanation": "Jujutsu Kaisen está na lista oficial de temas em alta do YouTube Brasil em 2026.",
-    "source": "Fonte editorial • YOUTUBE • 2026",
-    "url": "https://blog.youtube/intl/pt-br/culture-and-trends/os-principais-criadores-musicas-e-temas-em-alta-no-youtube-no-brasil-em-2026/"
-  },
-  {
-    "type": "current",
+    "type": "normal",
     "difficulty": "Média",
-    "category": "YOUTUBE • 2026",
-    "question": "Qual jogo foi citado pelo YouTube como um grande momento cultural de 2026?",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual escritor criou o detetive Hercule Poirot?",
     "options": [
-      "GTA VI",
-      "FIFA Street",
-      "The Sims 5",
-      "Valorant 2"
-    ],
-    "answer": 0,
-    "explanation": "O YouTube destacou o lançamento de GTA VI como um dos grandes momentos culturais de 2026.",
-    "source": "Fonte editorial • YOUTUBE • 2026",
-    "url": "https://blog.youtube/intl/pt-br/culture-and-trends/os-principais-criadores-musicas-e-temas-em-alta-no-youtube-no-brasil-em-2026/"
-  },
-  {
-    "type": "current",
-    "difficulty": "Fácil",
-    "category": "YOUTUBE • 2026",
-    "question": "Qual música ficou em segundo lugar no Top Músicas do YouTube Brasil em 2026?",
-    "options": [
-      "JETSKI",
-      "Dai Dai",
-      "Carnívoro",
-      "Peão Todo Tatuado"
-    ],
-    "answer": 0,
-    "explanation": "JETSKI, de Pedro Sampaio, MC Meno K e Melody, ficou em segundo lugar no Top Músicas do YouTube Brasil.",
-    "source": "Fonte editorial • YOUTUBE • 2026",
-    "url": "https://blog.youtube/intl/pt-br/culture-and-trends/os-principais-criadores-musicas-e-temas-em-alta-no-youtube-no-brasil-em-2026/"
-  },
-  {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "YOUTUBE • 2026",
-    "question": "Quem canta 'Dai Dai', faixa que apareceu no Top Músicas do YouTube Brasil em 2026?",
-    "options": [
-      "Shakira e Burna Boy",
-      "Anitta e The Weeknd",
-      "Karol G e Bad Bunny",
-      "Rosalía e Rauw Alejandro"
-    ],
-    "answer": 0,
-    "explanation": "A faixa 'Dai Dai' é uma colaboração de Shakira e Burna Boy.",
-    "source": "Fonte editorial • YOUTUBE • 2026",
-    "url": "https://blog.youtube/intl/pt-br/culture-and-trends/os-principais-criadores-musicas-e-temas-em-alta-no-youtube-no-brasil-em-2026/"
-  },
-  {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "YOUTUBE • 2026",
-    "question": "Qual criador liderou a lista de quem mais ganhou inscritos no YouTube Brasil em 2026?",
-    "options": [
-      "Natan por Aí",
-      "Bispo Bruno Leonardo",
-      "Emilly Vick",
-      "Rafa & Luiz"
+      "Arthur Conan Doyle",
+      "Agatha Christie",
+      "Edgar Allan Poe",
+      "Júlio Verne"
     ],
     "answer": 1,
-    "explanation": "Bispo Bruno Leonardo liderou a lista brasileira de criadores por crescimento de inscritos em 2026.",
-    "source": "Fonte editorial • YOUTUBE • 2026",
-    "url": "https://blog.youtube/intl/pt-br/culture-and-trends/os-principais-criadores-musicas-e-temas-em-alta-no-youtube-no-brasil-em-2026/"
+    "explanation": "Hercule Poirot é um dos personagens mais conhecidos de Agatha Christie."
   },
   {
-    "type": "current",
+    "type": "normal",
     "difficulty": "Difícil",
-    "category": "YOUTUBE • 2026",
-    "question": "Qual faixa liderou a lista de músicas usadas em Shorts no YouTube Brasil em 2026?",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual país tem como símbolo nacional a folha de bordo?",
     "options": [
-      "Brasil, de M4IA",
-      "NO BATIDÃO",
-      "Sou Favela",
-      "JETSKI"
+      "Canadá",
+      "Austrália",
+      "Irlanda",
+      "Noruega"
     ],
     "answer": 0,
-    "explanation": "'Brasil', de M4IA, ficou em primeiro lugar no Top Músicas em Shorts brasileiro.",
-    "source": "Fonte editorial • YOUTUBE • 2026",
-    "url": "https://blog.youtube/intl/pt-br/culture-and-trends/os-principais-criadores-musicas-e-temas-em-alta-no-youtube-no-brasil-em-2026/"
+    "explanation": "A folha de bordo aparece na bandeira e em vários símbolos canadenses."
   },
   {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "YOUTUBE • 2026",
-    "question": "Qual destas músicas ficou em segundo lugar no Top Músicas em Shorts do YouTube Brasil em 2026?",
-    "options": [
-      "NO BATIDÃO",
-      "Pipoca",
-      "Dai Dai",
-      "Resenha Na Laje"
-    ],
-    "answer": 0,
-    "explanation": "NO BATIDÃO, de ZXKAI e slxughter, ficou em segundo lugar na lista brasileira de músicas em Shorts.",
-    "source": "Fonte editorial • YOUTUBE • 2026",
-    "url": "https://blog.youtube/intl/pt-br/culture-and-trends/os-principais-criadores-musicas-e-temas-em-alta-no-youtube-no-brasil-em-2026/"
-  },
-  {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "YOUTUBE • 2026",
-    "question": "Qual criadora apareceu entre os nomes de destaque no Top Músicas em Shorts do YouTube Brasil com a faixa 'Pipoca'?",
-    "options": [
-      "Emilly Vick",
-      "Giuliana Mafra",
-      "Amandinha",
-      "Malu"
-    ],
-    "answer": 0,
-    "explanation": "Emilly Vick aparece no ranking com a música 'Pipoca'.",
-    "source": "Fonte editorial • YOUTUBE • 2026",
-    "url": "https://blog.youtube/intl/pt-br/culture-and-trends/os-principais-criadores-musicas-e-temas-em-alta-no-youtube-no-brasil-em-2026/"
-  },
-  {
-    "type": "current",
+    "type": "normal",
     "difficulty": "Fácil",
-    "category": "YOUTUBE • 2026",
-    "question": "Qual grande evento esportivo foi citado pelo YouTube como um dos assuntos de maior destaque no Brasil em 2026?",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a unidade de medida de frequência no Sistema Internacional?",
     "options": [
-      "Copa do Mundo FIFA",
-      "Jogos Pan-Americanos",
-      "Copa América feminina",
-      "Mundial de Rugby"
+      "Newton",
+      "Joule",
+      "Hertz",
+      "Pascal"
     ],
-    "answer": 0,
-    "explanation": "A Copa do Mundo FIFA aparece entre os temas em alta no YouTube Brasil em 2026.",
-    "source": "Fonte editorial • YOUTUBE • 2026",
-    "url": "https://blog.youtube/intl/pt-br/culture-and-trends/os-principais-criadores-musicas-e-temas-em-alta-no-youtube-no-brasil-em-2026/"
+    "answer": 2,
+    "explanation": "A frequência é medida em hertz, equivalente a ciclos por segundo."
   },
   {
-    "type": "current",
+    "type": "normal",
     "difficulty": "Média",
-    "category": "YOUTUBE • 2026",
-    "question": "Qual campeonato nacional de futebol apareceu entre os temas em alta do YouTube Brasil em 2026?",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da maior lua de Saturno?",
     "options": [
-      "Campeonato Brasileiro Série A",
-      "Copa do Nordeste",
-      "Paulistão A2",
-      "Copa Verde"
+      "Europa",
+      "Titã",
+      "Io",
+      "Fobos"
     ],
-    "answer": 0,
-    "explanation": "O Campeonato Brasileiro Série A integrou os temas em alta do YouTube Brasil em 2026.",
-    "source": "Fonte editorial • YOUTUBE • 2026",
-    "url": "https://blog.youtube/intl/pt-br/culture-and-trends/os-principais-criadores-musicas-e-temas-em-alta-no-youtube-no-brasil-em-2026/"
+    "answer": 1,
+    "explanation": "Titã é a maior lua de Saturno e possui uma atmosfera densa."
   },
   {
-    "type": "current",
+    "type": "normal",
     "difficulty": "Difícil",
-    "category": "AGÊNCIA BRASIL • 2026",
-    "question": "Segundo a retrospectiva da Agência Brasil, qual seleção venceu a Copa do Mundo masculina de 2026?",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual destes instrumentos mede a velocidade do vento?",
     "options": [
-      "Brasil",
+      "Pluviômetro",
+      "Anemômetro",
+      "Higrômetro",
+      "Termômetro"
+    ],
+    "answer": 1,
+    "explanation": "O anemômetro mede a velocidade do vento."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Em que cidade italiana fica o Coliseu?",
+    "options": [
+      "Veneza",
+      "Florença",
+      "Roma",
+      "Milão"
+    ],
+    "answer": 2,
+    "explanation": "O Coliseu é um antigo anfiteatro localizado em Roma."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da ciência que estuda os terremotos?",
+    "options": [
+      "Sismologia",
+      "Meteorologia",
+      "Oceanografia",
+      "Vulcanologia"
+    ],
+    "answer": 0,
+    "explanation": "A sismologia investiga os terremotos e a propagação das ondas sísmicas."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o principal componente do gás natural?",
+    "options": [
+      "Metano",
+      "Propano",
+      "Butano",
+      "Etano"
+    ],
+    "answer": 0,
+    "explanation": "O metano costuma ser o componente predominante do gás natural."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual destes países é atravessado pela linha do Equador?",
+    "options": [
+      "Uruguai",
+      "Equador",
       "Argentina",
-      "Espanha",
-      "França"
-    ],
-    "answer": 2,
-    "explanation": "A Agência Brasil registra a Espanha como campeã mundial de 2026, diante da Argentina.",
-    "source": "Fonte editorial • AGÊNCIA BRASIL • 2026",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes"
-  },
-  {
-    "type": "current",
-    "difficulty": "Fácil",
-    "category": "AGÊNCIA BRASIL • 2026",
-    "question": "Em quais três países foi disputada a Copa do Mundo masculina de 2026?",
-    "options": [
-      "Brasil, Argentina e Chile",
-      "EUA, Canadá e México",
-      "Espanha, Portugal e Marrocos",
-      "França, Alemanha e Itália"
+      "Paraguai"
     ],
     "answer": 1,
-    "explanation": "A edição de 2026 foi sediada por Estados Unidos, Canadá e México.",
-    "source": "Fonte editorial • AGÊNCIA BRASIL • 2026",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes"
+    "explanation": "O país Equador é atravessado pela linha imaginária que lhe dá nome."
   },
   {
-    "type": "current",
+    "type": "normal",
     "difficulty": "Média",
-    "category": "AGÊNCIA BRASIL • 2026",
-    "question": "Quantas seleções participaram da Copa do Mundo masculina de 2026?",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do famoso navio de pesquisa de Charles Darwin?",
     "options": [
-      "32",
-      "40",
-      "48",
-      "64"
+      "Endeavour",
+      "Beagle",
+      "Victory",
+      "Discovery"
+    ],
+    "answer": 1,
+    "explanation": "Darwin viajou a bordo do HMS Beagle durante sua expedição científica."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a capital da África do Sul onde fica a sede do governo executivo?",
+    "options": [
+      "Pretória",
+      "Cidade do Cabo",
+      "Durban",
+      "Joanesburgo"
+    ],
+    "answer": 0,
+    "explanation": "Pretória é a capital executiva da África do Sul."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a principal matéria-prima usada na fabricação tradicional do vidro comum?",
+    "options": [
+      "Calcário",
+      "Areia rica em sílica",
+      "Carvão",
+      "Argila"
+    ],
+    "answer": 1,
+    "explanation": "A sílica da areia é o componente fundamental do vidro comum."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da dança tradicional argentina associada ao casal e ao abraço?",
+    "options": [
+      "Samba",
+      "Tango",
+      "Flamenco",
+      "Merengue"
+    ],
+    "answer": 1,
+    "explanation": "O tango surgiu na região do Rio da Prata, especialmente em Buenos Aires e Montevidéu."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual planeta possui o dia mais longo em relação ao seu período de rotação?",
+    "options": [
+      "Marte",
+      "Vênus",
+      "Júpiter",
+      "Netuno"
+    ],
+    "answer": 1,
+    "explanation": "Vênus gira muito lentamente; sua rotação dura mais que sua translação ao redor do Sol."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do pigmento que dá a cor verde às plantas?",
+    "options": [
+      "Hemoglobina",
+      "Melanina",
+      "Clorofila",
+      "Queratina"
     ],
     "answer": 2,
-    "explanation": "A Copa de 2026 teve 48 seleções participantes.",
-    "source": "Fonte editorial • AGÊNCIA BRASIL • 2026",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes"
+    "explanation": "A clorofila absorve luz e participa da fotossíntese."
   },
   {
-    "type": "current",
+    "type": "normal",
     "difficulty": "Média",
-    "category": "AGÊNCIA BRASIL • 2026",
-    "question": "Qual foi a seleção que eliminou o Brasil nas oitavas de final da Copa de 2026, segundo a Agência Brasil?",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual país abriga o monte Kilimanjaro?",
+    "options": [
+      "Quênia",
+      "Tanzânia",
+      "Uganda",
+      "Etiópia"
+    ],
+    "answer": 1,
+    "explanation": "O Kilimanjaro está localizado na Tanzânia."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do tratado que encerrou oficialmente a Primeira Guerra Mundial entre a Alemanha e os Aliados?",
+    "options": [
+      "Tratado de Tordesilhas",
+      "Tratado de Versalhes",
+      "Tratado de Utrecht",
+      "Tratado de Paris de 1763"
+    ],
+    "answer": 1,
+    "explanation": "O Tratado de Versalhes foi assinado em 1919."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a capital do Vietnã?",
+    "options": [
+      "Ho Chi Minh",
+      "Hanói",
+      "Da Nang",
+      "Hue"
+    ],
+    "answer": 1,
+    "explanation": "Hanói é a capital do Vietnã."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do processo de formação de rochas a partir do resfriamento do magma?",
+    "options": [
+      "Sedimentação",
+      "Metamorfismo",
+      "Solidificação magmática",
+      "Erosão"
+    ],
+    "answer": 2,
+    "explanation": "Rochas ígneas se formam quando magma ou lava esfria e solidifica."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o animal terrestre mais rápido em curtas distâncias?",
+    "options": [
+      "Leão",
+      "Guepardo",
+      "Antílope",
+      "Avestruz"
+    ],
+    "answer": 1,
+    "explanation": "O guepardo é conhecido por atingir as maiores velocidades entre os animais terrestres."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da famosa biblioteca da Antiguidade localizada no Egito?",
+    "options": [
+      "Biblioteca de Pérgamo",
+      "Biblioteca de Alexandria",
+      "Biblioteca de Nínive",
+      "Biblioteca de Éfeso"
+    ],
+    "answer": 1,
+    "explanation": "A Biblioteca de Alexandria foi um importante centro de conhecimento do mundo antigo."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a capital da Islândia?",
+    "options": [
+      "Oslo",
+      "Reykjavík",
+      "Helsinque",
+      "Tallinn"
+    ],
+    "answer": 1,
+    "explanation": "Reykjavík é a capital islandesa."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a parte do olho responsável por controlar a quantidade de luz que entra?",
+    "options": [
+      "Retina",
+      "Íris",
+      "Córnea",
+      "Cristalino"
+    ],
+    "answer": 1,
+    "explanation": "A íris ajusta o tamanho da pupila e regula a entrada de luz."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da técnica japonesa de reparar cerâmica quebrada com laca e pó de ouro?",
+    "options": [
+      "Origami",
+      "Ikebana",
+      "Kintsugi",
+      "Bonsai"
+    ],
+    "answer": 2,
+    "explanation": "Kintsugi valoriza as marcas do reparo em vez de escondê-las."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do primeiro satélite artificial colocado em órbita da Terra?",
+    "options": [
+      "Explorer 1",
+      "Sputnik 1",
+      "Vostok 1",
+      "Luna 2"
+    ],
+    "answer": 1,
+    "explanation": "A União Soviética lançou o Sputnik 1 em 1957."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual país tem a cidade de Samarcanda?",
+    "options": [
+      "Uzbequistão",
+      "Geórgia",
+      "Armênia",
+      "Azerbaijão"
+    ],
+    "answer": 0,
+    "explanation": "Samarcanda é uma cidade histórica do Uzbequistão."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da estrutura celular que contém a maior parte do material genético das células eucarióticas?",
+    "options": [
+      "Ribossomo",
+      "Núcleo",
+      "Lisossomo",
+      "Membrana"
+    ],
+    "answer": 1,
+    "explanation": "O núcleo abriga a maior parte do DNA das células eucarióticas."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a capital da Etiópia?",
+    "options": [
+      "Nairóbi",
+      "Adis Abeba",
+      "Cartum",
+      "Kampala"
+    ],
+    "answer": 1,
+    "explanation": "Adis Abeba é a capital da Etiópia e sede da União Africana."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do instrumento musical de sopro formado por tubos de diferentes comprimentos?",
+    "options": [
+      "Harpa",
+      "Flauta de Pã",
+      "Acordeão",
+      "Cítara"
+    ],
+    "answer": 1,
+    "explanation": "A flauta de Pã reúne tubos de tamanhos variados, cada um produzindo uma nota."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a unidade usada para medir energia no Sistema Internacional?",
+    "options": [
+      "Watt",
+      "Joule",
+      "Volt",
+      "Ampere"
+    ],
+    "answer": 1,
+    "explanation": "O joule é a unidade padrão de energia no SI."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do fenômeno em que uma espécie se beneficia e a outra não é significativamente afetada?",
+    "options": [
+      "Parasitismo",
+      "Mutualismo",
+      "Comensalismo",
+      "Competição"
+    ],
+    "answer": 2,
+    "explanation": "No comensalismo, uma espécie obtém benefício sem efeito relevante sobre a outra."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a capital do Nepal?",
+    "options": [
+      "Katmandu",
+      "Daca",
+      "Thimphu",
+      "Colombo"
+    ],
+    "answer": 0,
+    "explanation": "Katmandu é a capital do Nepal."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da corrente marítima fria que influencia o litoral oeste da América do Sul?",
+    "options": [
+      "Corrente do Golfo",
+      "Corrente de Humboldt",
+      "Corrente do Brasil",
+      "Corrente de Kuroshio"
+    ],
+    "answer": 1,
+    "explanation": "A corrente de Humboldt transporta águas frias pelo Pacífico ao longo da costa sul-americana."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do autor de 'O Pequeno Príncipe'?",
+    "options": [
+      "Victor Hugo",
+      "Antoine de Saint-Exupéry",
+      "Jules Verne",
+      "Albert Camus"
+    ],
+    "answer": 1,
+    "explanation": "O escritor e aviador francês Saint-Exupéry publicou a obra em 1943."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a capital da Eslováquia?",
+    "options": [
+      "Liubliana",
+      "Bratislava",
+      "Zagreb",
+      "Sarajevo"
+    ],
+    "answer": 1,
+    "explanation": "Bratislava é a capital da Eslováquia."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da escala que classifica a intensidade dos furacões no Atlântico?",
+    "options": [
+      "Fujita",
+      "Saffir-Simpson",
+      "Mercalli",
+      "Beaufort"
+    ],
+    "answer": 1,
+    "explanation": "A escala Saffir-Simpson classifica furacões em cinco categorias."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual destes animais é um mamífero que põe ovos?",
+    "options": [
+      "Coala",
+      "Ornitorrinco",
+      "Lontra",
+      "Foca"
+    ],
+    "answer": 1,
+    "explanation": "O ornitorrinco é um monotremado, grupo de mamíferos que põem ovos."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da maior ilha do mundo, desconsiderando continentes?",
+    "options": [
+      "Bornéu",
+      "Groenlândia",
+      "Madagascar",
+      "Nova Guiné"
+    ],
+    "answer": 1,
+    "explanation": "A Groenlândia é considerada a maior ilha do mundo."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da arte japonesa de dobrar papel?",
+    "options": [
+      "Caligrafia",
+      "Origami",
+      "Kendo",
+      "Kabuki"
+    ],
+    "answer": 1,
+    "explanation": "Origami é a arte tradicional de criar formas dobrando papel."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o país de origem do queijo gouda?",
+    "options": [
+      "França",
+      "Países Baixos",
+      "Suíça",
+      "Dinamarca"
+    ],
+    "answer": 1,
+    "explanation": "Gouda é um queijo tradicional associado à cidade homônima nos Países Baixos."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do fenômeno óptico que separa a luz branca em várias cores ao atravessar um prisma?",
+    "options": [
+      "Difração",
+      "Dispersão",
+      "Reflexão total",
+      "Polarização"
+    ],
+    "answer": 1,
+    "explanation": "A dispersão ocorre porque diferentes comprimentos de onda sofrem refrações diferentes."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a capital do Senegal?",
+    "options": [
+      "Dacar",
+      "Bamaco",
+      "Conacri",
+      "Lomé"
+    ],
+    "answer": 0,
+    "explanation": "Dacar é a capital do Senegal."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome da proteína que transporta oxigênio no sangue?",
+    "options": [
+      "Insulina",
+      "Hemoglobina",
+      "Colágeno",
+      "Queratina"
+    ],
+    "answer": 1,
+    "explanation": "A hemoglobina presente nas hemácias transporta oxigênio."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do famoso relógio localizado no Palácio de Westminster, em Londres?",
+    "options": [
+      "Big Ben",
+      "Big Clock",
+      "Royal Time",
+      "Westminster Bell"
+    ],
+    "answer": 0,
+    "explanation": "Big Ben é o apelido do grande sino da torre do relógio de Westminster."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é o nome do esporte praticado sobre uma prancha em ondas do mar?",
+    "options": [
+      "Windsurf",
+      "Surfe",
+      "Wakeboard",
+      "Kitesurf"
+    ],
+    "answer": 1,
+    "explanation": "No surfe, o atleta desliza sobre as ondas usando uma prancha."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "CONHECIMENTOS GERAIS",
+    "question": "Qual é a capital do Camboja?",
+    "options": [
+      "Vientiane",
+      "Phnom Penh",
+      "Yangon",
+      "Hanoi"
+    ],
+    "answer": 1,
+    "explanation": "Phnom Penh é a capital do Camboja."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do processo pelo qual o vapor de água forma gotículas líquidas?",
+    "options": [
+      "Sublimação",
+      "Condensação",
+      "Fusão",
+      "Ebulição"
+    ],
+    "answer": 1,
+    "explanation": "Na condensação, o vapor perde energia e passa ao estado líquido."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome da famosa rota comercial que conectava o Oriente à Europa na Antiguidade e Idade Média?",
+    "options": [
+      "Rota do Âmbar",
+      "Rota da Seda",
+      "Rota das Especiarias do Atlântico",
+      "Caminho Real"
+    ],
+    "answer": 1,
+    "explanation": "A Rota da Seda era uma rede de caminhos comerciais entre Ásia e Europa."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do satélite natural de Marte conhecido como o maior dos dois?",
+    "options": [
+      "Deimos",
+      "Fobos",
+      "Europa",
+      "Tritão"
+    ],
+    "answer": 1,
+    "explanation": "Fobos é a maior e mais próxima das duas luas de Marte."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é a capital da Irlanda?",
+    "options": [
+      "Cork",
+      "Dublin",
+      "Galway",
+      "Belfast"
+    ],
+    "answer": 1,
+    "explanation": "Dublin é a capital da República da Irlanda."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome da região do cérebro mais associada ao equilíbrio e à coordenação motora?",
+    "options": [
+      "Hipotálamo",
+      "Cerebelo",
+      "Amígdala",
+      "Hipocampo"
+    ],
+    "answer": 1,
+    "explanation": "O cerebelo participa do equilíbrio, postura e coordenação dos movimentos."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do estilo arquitetônico caracterizado por arcos ogivais e grandes vitrais?",
+    "options": [
+      "Românico",
+      "Gótico",
+      "Neoclássico",
+      "Art déco"
+    ],
+    "answer": 1,
+    "explanation": "A arquitetura gótica é marcada por arcos pontiagudos, abóbadas e vitrais."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o país de origem do taekwondo?",
     "options": [
       "Japão",
-      "Noruega",
-      "Portugal",
-      "Croácia"
+      "Coreia",
+      "China",
+      "Tailândia"
     ],
     "answer": 1,
-    "explanation": "A retrospectiva da Agência Brasil informa que o Brasil foi eliminado pela Noruega nas oitavas.",
-    "source": "Fonte editorial • AGÊNCIA BRASIL • 2026",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes"
+    "explanation": "O taekwondo é uma arte marcial desenvolvida na Coreia."
   },
   {
-    "type": "current",
+    "type": "normal",
     "difficulty": "Fácil",
-    "category": "AGÊNCIA BRASIL • 2026",
-    "question": "Qual seleção foi vice-campeã da Copa do Mundo masculina de 2026?",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome da medida da quantidade de matéria de um corpo?",
     "options": [
-      "Argentina",
-      "Brasil",
-      "Alemanha",
-      "Inglaterra"
+      "Densidade",
+      "Massa",
+      "Volume",
+      "Pressão"
     ],
-    "answer": 0,
-    "explanation": "A Argentina ficou com o vice-campeonato diante da Espanha.",
-    "source": "Fonte editorial • AGÊNCIA BRASIL • 2026",
-    "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/o-brasil-e-o-mundo-em-2026-relembre-12-fatos-marcantes"
+    "answer": 1,
+    "explanation": "A massa mede a quantidade de matéria de um corpo."
   },
   {
-    "type": "current",
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é a capital da Letônia?",
+    "options": [
+      "Vilnius",
+      "Riga",
+      "Tallinn",
+      "Minsk"
+    ],
+    "answer": 1,
+    "explanation": "Riga é a capital da Letônia."
+  },
+  {
+    "type": "normal",
     "difficulty": "Difícil",
-    "category": "TIKTOK • 2026",
-    "question": "Qual artista fez o show do intervalo do Super Bowl e entrou na retrospectiva global do TikTok 2026?",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do fenômeno em que a Lua parece mudar de formato ao longo do mês?",
     "options": [
-      "Bad Bunny",
-      "Drake",
-      "The Weeknd",
-      "Bruno Mars"
+      "Eclipses",
+      "Fases lunares",
+      "Precessão",
+      "Marés"
     ],
-    "answer": 0,
-    "explanation": "Bad Bunny foi um dos destaques globais citados pelo TikTok em 2026.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
-  },
-  {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "TIKTOK • 2026",
-    "question": "Qual artista voltou ao festival Coachella em 2026, segundo a retrospectiva do TikTok?",
-    "options": [
-      "Justin Bieber",
-      "Ed Sheeran",
-      "Harry Styles",
-      "Shawn Mendes"
-    ],
-    "answer": 0,
-    "explanation": "O retorno de Justin Bieber ao Coachella foi citado entre os destaques globais do ano.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
-  },
-  {
-    "type": "current",
-    "difficulty": "Fácil",
-    "category": "TIKTOK • 2026",
-    "question": "Qual missão espacial foi citada pelo TikTok entre os grandes momentos globais de 2026?",
-    "options": [
-      "Artemis II",
-      "Apollo 18",
-      "Voyager 3",
-      "Mars One"
-    ],
-    "answer": 0,
-    "explanation": "A missão Artemis II sobrevoando a Lua aparece na retrospectiva global do TikTok.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
-  },
-  {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "TIKTOK • 2026",
-    "question": "Qual mascote animal virou assunto global no TikTok em 2026 por aparecer com uma pelúcia?",
-    "options": [
-      "Macaquinho Punch",
-      "Gato Larry",
-      "Cachorro Bobi",
-      "Pinguim Pesto"
-    ],
-    "answer": 0,
-    "explanation": "O macaquinho Punch e sua pelúcia foram citados na lista global de momentos do TikTok.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
-  },
-  {
-    "type": "current",
-    "difficulty": "Média",
-    "category": "TIKTOK • 2026",
-    "question": "Qual atleta do skate artístico no gelo foi citada na retrospectiva global do TikTok por patinar ao som de 'Stateside'?",
-    "options": [
-      "Alysa Liu",
-      "Eileen Gu",
-      "Kaori Sakamoto",
-      "Madison Chock"
-    ],
-    "answer": 0,
-    "explanation": "Alysa Liu foi destacada na lista global de tendências do TikTok em 2026.",
-    "source": "Fonte editorial • TIKTOK • 2026",
-    "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
+    "answer": 1,
+    "explanation": "As fases resultam da porção iluminada da Lua que vemos da Terra."
   },
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "FILMES",
-    "question": "No filme 'Procurando Nemo', que tipo de peixe é Nemo?",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome da famosa ópera de Bizet que tem uma protagonista cigarreira?",
     "options": [
-      "Peixe-palhaço",
-      "Peixe-leão",
-      "Peixe-espada",
-      "Baiacu"
+      "Aida",
+      "Carmen",
+      "La Traviata",
+      "O Barbeiro de Sevilha"
     ],
-    "answer": 0,
-    "explanation": "Nemo é um peixe-palhaço, da espécie conhecida como Amphiprion ocellaris."
+    "answer": 1,
+    "explanation": "Carmen é uma ópera de Georges Bizet estreada em 1875."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é a capital do Laos?",
+    "options": [
+      "Phnom Penh",
+      "Vientiane",
+      "Bangkok",
+      "Hanoi"
+    ],
+    "answer": 1,
+    "explanation": "Vientiane é a capital do Laos."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do maior recife de coral do mundo?",
+    "options": [
+      "Recife de Belize",
+      "Grande Barreira de Corais",
+      "Recife de Ningaloo",
+      "Triângulo de Coral"
+    ],
+    "answer": 1,
+    "explanation": "A Grande Barreira de Corais fica na costa nordeste da Austrália."
   },
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "FILMES",
-    "question": "Qual é o nome do reino onde se passa boa parte da história de 'Frozen'?",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do instrumento que registra a pressão atmosférica?",
+    "options": [
+      "Barômetro",
+      "Anemômetro",
+      "Higrômetro",
+      "Pluviômetro"
+    ],
+    "answer": 0,
+    "explanation": "O barômetro é usado para medir a pressão atmosférica."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é a capital da Hungria?",
+    "options": [
+      "Praga",
+      "Budapeste",
+      "Bucareste",
+      "Belgrado"
+    ],
+    "answer": 1,
+    "explanation": "Budapeste é a capital da Hungria."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome da técnica agrícola de cultivar plantas sem solo, usando solução nutritiva?",
+    "options": [
+      "Hidroponia",
+      "Rotação de culturas",
+      "Terraceamento",
+      "Compostagem"
+    ],
+    "answer": 0,
+    "explanation": "Na hidroponia, as raízes recebem água e nutrientes sem solo convencional."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do personagem principal da série de livros 'Percy Jackson'?",
+    "options": [
+      "Harry Potter",
+      "Percy Jackson",
+      "Artemis Fowl",
+      "Eragon"
+    ],
+    "answer": 1,
+    "explanation": "Percy Jackson é um semideus filho de Poseidon na série de Rick Riordan."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "No filme 'O Rei Leão', qual é o nome do pai de Simba?",
+    "options": [
+      "Scar",
+      "Mufasa",
+      "Rafiki",
+      "Zazu"
+    ],
+    "answer": 1,
+    "explanation": "Mufasa é o pai de Simba e rei das Terras do Reino."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Em 'De Volta para o Futuro', qual é o sobrenome de Marty?",
+    "options": [
+      "McFly",
+      "Brown",
+      "Tannen",
+      "Wilson"
+    ],
+    "answer": 0,
+    "explanation": "Marty McFly é o protagonista da trilogia."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual atriz interpreta Hermione Granger nos filmes de Harry Potter?",
+    "options": [
+      "Emma Stone",
+      "Emma Watson",
+      "Keira Knightley",
+      "Natalie Portman"
+    ],
+    "answer": 1,
+    "explanation": "Emma Watson interpreta Hermione Granger na série de filmes."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Em 'Jurassic Park', qual tipo de animal é recriado por meio de engenharia genética?",
+    "options": [
+      "Mamutes",
+      "Dinossauros",
+      "Dodos",
+      "Tigres-dentes-de-sabre"
+    ],
+    "answer": 1,
+    "explanation": "A trama gira em torno de dinossauros recriados a partir de DNA antigo."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do reino fictício governado por T'Challa no universo Marvel?",
+    "options": [
+      "Genosha",
+      "Wakanda",
+      "Latveria",
+      "Sokovia"
+    ],
+    "answer": 1,
+    "explanation": "Wakanda é a nação fictícia associada ao Pantera Negra."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "No filme 'O Poderoso Chefão', qual é o sobrenome da família central?",
+    "options": [
+      "Soprano",
+      "Corleone",
+      "Capone",
+      "Barzini"
+    ],
+    "answer": 1,
+    "explanation": "A família Corleone está no centro da história de O Poderoso Chefão."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do robô protagonista do filme da Pixar lançado em 2008?",
+    "options": [
+      "EVE",
+      "WALL·E",
+      "R2-D2",
+      "Baymax"
+    ],
+    "answer": 1,
+    "explanation": "WALL·E é um robô compactador de lixo que protagoniza a animação."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual personagem da saga 'Star Wars' é conhecido como o mestre Jedi de Luke Skywalker?",
+    "options": [
+      "Obi-Wan Kenobi",
+      "Han Solo",
+      "Chewbacca",
+      "Lando Calrissian"
+    ],
+    "answer": 0,
+    "explanation": "Obi-Wan orienta Luke no início de sua jornada Jedi."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Em 'Divertida Mente', qual emoção é representada pela cor azul?",
+    "options": [
+      "Alegria",
+      "Raiva",
+      "Tristeza",
+      "Nojinho"
+    ],
+    "answer": 2,
+    "explanation": "Tristeza é representada em azul na animação."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do arqueólogo aventureiro interpretado por Harrison Ford?",
+    "options": [
+      "Rick Deckard",
+      "Indiana Jones",
+      "Han Solo",
+      "Jack Ryan"
+    ],
+    "answer": 1,
+    "explanation": "Indiana Jones é o personagem central da franquia de aventura."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome da escola de monstros no filme 'Monstros S.A.'?",
+    "options": [
+      "Universidade Monstros",
+      "Monstros S.A.",
+      "Não há escola na história",
+      "Instituto Medonho"
+    ],
+    "answer": 0,
+    "explanation": "A Universidade Monstros aparece no filme que conta a origem de Mike e Sulley."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "No filme 'O Senhor dos Anéis', qual criatura é conhecida por dizer 'Meu precioso'?",
+    "options": [
+      "Saruman",
+      "Gollum",
+      "Gimli",
+      "Boromir"
+    ],
+    "answer": 1,
+    "explanation": "Gollum chama o Um Anel de 'meu precioso'."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual atriz interpreta Katniss Everdeen na franquia 'Jogos Vorazes'?",
+    "options": [
+      "Jennifer Lawrence",
+      "Shailene Woodley",
+      "Kristen Stewart",
+      "Brie Larson"
+    ],
+    "answer": 0,
+    "explanation": "Jennifer Lawrence interpreta Katniss Everdeen nos filmes."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do navio pirata de Jack Sparrow em 'Piratas do Caribe'?",
+    "options": [
+      "Holandês Voador",
+      "Pérola Negra",
+      "Interceptor",
+      "Queen Anne's Revenge"
+    ],
+    "answer": 1,
+    "explanation": "O Pérola Negra é o navio mais associado a Jack Sparrow."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "No filme 'Up: Altas Aventuras', qual é o nome do menino escoteiro?",
+    "options": [
+      "Russell",
+      "Dug",
+      "Kevin",
+      "Carl"
+    ],
+    "answer": 0,
+    "explanation": "Russell é o jovem escoteiro que acompanha Carl na aventura."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual personagem da DC Comics é o alter ego de Bruce Wayne?",
+    "options": [
+      "Superman",
+      "Batman",
+      "Flash",
+      "Aquaman"
+    ],
+    "answer": 1,
+    "explanation": "Bruce Wayne combate o crime como Batman."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do planeta natal do Superman?",
+    "options": [
+      "Tatooine",
+      "Krypton",
+      "Vulcano",
+      "Asgard"
+    ],
+    "answer": 1,
+    "explanation": "Superman nasceu no planeta Krypton."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Em 'Ratatouille', qual é o nome do rato que sonha em ser chef?",
+    "options": [
+      "Émile",
+      "Remy",
+      "Linguini",
+      "Django"
+    ],
+    "answer": 1,
+    "explanation": "Remy é o rato protagonista apaixonado por culinária."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome da protagonista do filme 'Legalmente Loira'?",
+    "options": [
+      "Elle Woods",
+      "Cher Horowitz",
+      "Mia Thermopolis",
+      "Andy Sachs"
+    ],
+    "answer": 0,
+    "explanation": "Elle Woods é a personagem interpretada por Reese Witherspoon."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "No universo de 'Avatar', como se chama o povo azul que vive em Pandora?",
+    "options": [
+      "Klingons",
+      "Na'vi",
+      "Wookiees",
+      "Asgardianos"
+    ],
+    "answer": 1,
+    "explanation": "Os Na'vi são os habitantes nativos de Pandora."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do dinossauro amigo de Hiccup em 'Como Treinar o Seu Dragão'?",
+    "options": [
+      "Banguela",
+      "Fúria",
+      "Dente-de-Sabre",
+      "Soluço"
+    ],
+    "answer": 0,
+    "explanation": "Banguela é um Fúria da Noite que cria um vínculo com Hiccup."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual personagem de 'Friends' trabalha como paleontólogo?",
+    "options": [
+      "Joey Tribbiani",
+      "Ross Geller",
+      "Chandler Bing",
+      "Gunther"
+    ],
+    "answer": 1,
+    "explanation": "Ross Geller é paleontólogo e trabalha com fósseis."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome da cidade fictícia onde se passa boa parte de 'Stranger Things'?",
+    "options": [
+      "Riverdale",
+      "Hawkins",
+      "Sunnydale",
+      "Stars Hollow"
+    ],
+    "answer": 1,
+    "explanation": "Hawkins é a cidade fictícia do estado de Indiana na série."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual ator interpretou o personagem Neo na trilogia original de 'Matrix'?",
+    "options": [
+      "Brad Pitt",
+      "Keanu Reeves",
+      "Christian Bale",
+      "Tom Cruise"
+    ],
+    "answer": 1,
+    "explanation": "Keanu Reeves interpreta Neo nos filmes Matrix."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Em 'A Fantástica Fábrica de Chocolate', qual é o nome do excêntrico dono da fábrica?",
+    "options": [
+      "Willy Wonka",
+      "Charles Xavier",
+      "Walter White",
+      "Edward Scissorhands"
+    ],
+    "answer": 0,
+    "explanation": "Willy Wonka é o chocolatier criador da fábrica fantástica."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome da princesa protagonista do filme 'Valente' (Brave)?",
+    "options": [
+      "Moana",
+      "Merida",
+      "Rapunzel",
+      "Tiana"
+    ],
+    "answer": 1,
+    "explanation": "Merida é a princesa arqueira protagonista de Valente."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Em 'Oppenheimer', qual cientista é interpretado por Cillian Murphy?",
+    "options": [
+      "Albert Einstein",
+      "J. Robert Oppenheimer",
+      "Niels Bohr",
+      "Enrico Fermi"
+    ],
+    "answer": 1,
+    "explanation": "Cillian Murphy interpreta o físico J. Robert Oppenheimer."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual filme de animação apresenta a família Madrigal e a casa mágica Casita?",
+    "options": [
+      "Encanto",
+      "Coco",
+      "Viva: A Vida é uma Festa",
+      "Luca"
+    ],
+    "answer": 0,
+    "explanation": "Encanto acompanha a família Madrigal em uma casa mágica na Colômbia."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do protagonista da franquia 'Missão: Impossível'?",
+    "options": [
+      "Jason Bourne",
+      "Ethan Hunt",
+      "James Bond",
+      "Jack Reacher"
+    ],
+    "answer": 1,
+    "explanation": "Ethan Hunt é o agente interpretado por Tom Cruise."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "No filme 'Coco', qual instrumento Miguel deseja tocar?",
+    "options": [
+      "Violino",
+      "Piano",
+      "Violão",
+      "Trompete"
+    ],
+    "answer": 2,
+    "explanation": "Miguel sonha em ser músico e toca violão."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual atriz interpreta a personagem Barbie no filme de 2023?",
+    "options": [
+      "Margot Robbie",
+      "Anne Hathaway",
+      "Scarlett Johansson",
+      "Florence Pugh"
+    ],
+    "answer": 0,
+    "explanation": "Margot Robbie protagoniza o filme Barbie de 2023."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do vilão principal do primeiro filme 'Os Vingadores' (2012)?",
+    "options": [
+      "Ultron",
+      "Loki",
+      "Thanos",
+      "Red Skull"
+    ],
+    "answer": 1,
+    "explanation": "Loki é o antagonista central do primeiro filme dos Vingadores."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual personagem da animação 'Kung Fu Panda' é conhecido como o Dragão Guerreiro?",
+    "options": [
+      "Mestre Shifu",
+      "Po",
+      "Tigresa",
+      "Tai Lung"
+    ],
+    "answer": 1,
+    "explanation": "Po é escolhido como o Dragão Guerreiro."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome da cidade onde se passa o filme 'Batman: O Cavaleiro das Trevas'?",
+    "options": [
+      "Metropolis",
+      "Gotham City",
+      "Central City",
+      "Star City"
+    ],
+    "answer": 1,
+    "explanation": "Gotham City é a cidade fictícia protegida por Batman."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "No filme 'A Origem' (Inception), qual objeto o personagem Cobb usa como totem?",
+    "options": [
+      "Um dado",
+      "Um pião",
+      "Uma moeda",
+      "Um relógio"
+    ],
+    "answer": 1,
+    "explanation": "Cobb usa um pião para testar se está sonhando."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do protagonista do filme 'Gladiador', interpretado por Russell Crowe?",
+    "options": [
+      "Commodus",
+      "Maximus",
+      "Lucius",
+      "Titus"
+    ],
+    "answer": 1,
+    "explanation": "Maximus é o general romano que busca justiça no filme."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do urso protagonista dos filmes 'Paddington'?",
+    "options": [
+      "Winnie",
+      "Baloo",
+      "Paddington",
+      "Rupert"
+    ],
+    "answer": 2,
+    "explanation": "Paddington é o urso peruano que chega a Londres."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES E SÉRIES",
+    "question": "Em 'A Pequena Sereia', qual é o nome do caranguejo conselheiro de Tritão?",
+    "options": [
+      "Sebastião",
+      "Linguado",
+      "Úrsula",
+      "Eric"
+    ],
+    "answer": 0,
+    "explanation": "Sebastião é o caranguejo que aconselha o rei Tritão."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual é o nome do reino gelado em 'As Crônicas de Nárnia: O Leão, a Feiticeira e o Guarda-Roupa'?",
     "options": [
       "Arendelle",
       "Nárnia",
-      "Corona",
-      "Wakanda"
+      "Oz",
+      "Terabítia"
     ],
-    "answer": 0,
-    "explanation": "Arendelle é o reino fictício governado por Elsa e Anna."
+    "answer": 1,
+    "explanation": "Nárnia é o mundo fantástico dominado pela Feiticeira Branca no início da história."
   },
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "FILMES",
-    "question": "Em 'Matrix', qual pílula Neo escolhe tomar?",
+    "category": "FILMES E SÉRIES",
+    "question": "Qual personagem de 'The Office' é gerente regional da filial de Scranton no início da série?",
     "options": [
-      "A azul",
-      "A vermelha",
-      "A verde",
-      "A amarela"
-    ],
-    "answer": 1,
-    "explanation": "Neo escolhe a pílula vermelha para descobrir a verdade sobre a Matrix."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "FILMES",
-    "question": "Qual é o nome do ogro protagonista da franquia 'Shrek'?",
-    "options": [
-      "Burro",
-      "Shrek",
-      "Fiona",
-      "Lord Farquaad"
-    ],
-    "answer": 1,
-    "explanation": "Shrek é o ogro que protagoniza a franquia de animação."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "FILMES",
-    "question": "Quem dirigiu o filme 'Titanic', lançado em 1997?",
-    "options": [
-      "Steven Spielberg",
-      "James Cameron",
-      "Christopher Nolan",
-      "Ridley Scott"
-    ],
-    "answer": 1,
-    "explanation": "James Cameron escreveu e dirigiu o sucesso cinematográfico Titanic."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "FILMES",
-    "question": "Em 'Harry Potter', qual é o nome da coruja de Harry?",
-    "options": [
-      "Edwiges",
-      "Fawkes",
-      "Bicuço",
-      "Perebas"
-    ],
-    "answer": 0,
-    "explanation": "Edwiges é a coruja-das-neves que acompanha Harry Potter."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "FILMES",
-    "question": "Qual ator interpreta Jack Sparrow em 'Piratas do Caribe'?",
-    "options": [
-      "Orlando Bloom",
-      "Javier Bardem",
-      "Johnny Depp",
-      "Brad Pitt"
+      "Jim Halpert",
+      "Dwight Schrute",
+      "Michael Scott",
+      "Andy Bernard"
     ],
     "answer": 2,
-    "explanation": "Johnny Depp interpreta o capitão Jack Sparrow na franquia."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Média",
-    "category": "FILMES",
-    "question": "No universo Marvel, qual é o nome do martelo de Thor?",
-    "options": [
-      "Stormbreaker",
-      "Mjölnir",
-      "Gungnir",
-      "Excalibur"
-    ],
-    "answer": 1,
-    "explanation": "Mjölnir é o martelo mágico associado a Thor."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Fácil",
-    "category": "FILMES",
-    "question": "Qual personagem diz 'Ao infinito e além!' em 'Toy Story'?",
-    "options": [
-      "Woody",
-      "Sr. Cabeça de Batata",
-      "Buzz Lightyear",
-      "Rex"
-    ],
-    "answer": 2,
-    "explanation": "A frase marcante é dita pelo patrulheiro espacial Buzz Lightyear."
-  },
-  {
-    "type": "normal",
-    "difficulty": "Difícil",
-    "category": "FILMES",
-    "question": "Qual foi o primeiro longa-metragem de animação lançado pelos estúdios Disney?",
-    "options": [
-      "Pinóquio",
-      "Fantasia",
-      "Branca de Neve e os Sete Anões",
-      "Dumbo"
-    ],
-    "answer": 2,
-    "explanation": "Branca de Neve e os Sete Anões estreou em 1937 e foi o primeiro longa-metragem animado da Disney."
+    "explanation": "Michael Scott é o gerente regional interpretado por Steve Carell."
   }
 ];
 
@@ -1608,12 +1927,9 @@ const homeScreen = $("home-screen"), quizScreen = $("quiz-screen"), endScreen = 
 function shuffle(items){const copy=[...items];for(let i=copy.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[copy[i],copy[j]]=[copy[j],copy[i]];}return copy;}
 function updateCount(value){selectedCount=Math.max(5,Math.min(30,Number(value)||10));$("question-count").value=selectedCount;$("count-value").textContent=selectedCount;}
 function buildRound(count){
-  // Mantém a proporção o mais próxima possível: 70% tradicionais e 30% atuais.
-  const currentCount=Math.round(count*.3), normalCount=count-currentCount;
-  const normal=shuffle(QUESTIONS.filter(q=>q.type==="normal")).slice(0,normalCount);
-  const current=shuffle(QUESTIONS.filter(q=>q.type==="current")).slice(0,currentCount);
-  if(normal.length<normalCount||current.length<currentCount){throw new Error("O banco ainda não tem perguntas suficientes para esta rodada.");}
-  return shuffle([...normal,...current]).map(q=>({...q,options:shuffle(q.options.map((label,index)=>({label,correct:index===q.answer})))}));
+  const pool=shuffle(QUESTIONS);
+  if(pool.length<count){throw new Error("O banco ainda não tem perguntas suficientes para esta rodada.");}
+  return pool.slice(0,count).map(q=>({...q,options:shuffle(q.options.map((label,index)=>({label,correct:index===q.answer})))}));
 }
 function startRound(){
   try{round=buildRound(selectedCount);position=0;homeScreen.classList.add("hidden");endScreen.classList.add("hidden");quizScreen.classList.remove("hidden");renderQuestion();}
