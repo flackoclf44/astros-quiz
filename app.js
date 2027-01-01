@@ -2,7 +2,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Difícil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do processo em que a água passa do estado líquido para o gasoso?",
     "options": [
       "Evaporação",
@@ -16,7 +16,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes países tem formato aproximado de uma bota?",
     "options": [
       "Chile",
@@ -30,7 +30,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o maior órgão do corpo humano?",
     "options": [
       "Coração",
@@ -44,7 +44,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "EM",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Em qual esporte se usa uma raquete e uma peteca?",
     "options": [
       "Tênis",
@@ -58,7 +58,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o coletivo de lobos?",
     "options": [
       "Alcateia",
@@ -72,7 +72,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é a moeda oficial do Japão?",
     "options": [
       "Won",
@@ -86,7 +86,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes materiais é atraído por um ímã comum?",
     "options": [
       "Madeira",
@@ -100,7 +100,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da linha imaginária que divide a Terra em hemisférios Norte e Sul?",
     "options": [
       "Trópico de Câncer",
@@ -114,7 +114,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o idioma oficial mais falado na Argentina?",
     "options": [
       "Português",
@@ -128,7 +128,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes instrumentos tem teclas, cordas e martelos?",
     "options": [
       "Flauta",
@@ -142,7 +142,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUANTOS",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Quantos minutos há em duas horas e meia?",
     "options": [
       "120",
@@ -156,7 +156,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da estrela mais próxima da Terra?",
     "options": [
       "Sirius",
@@ -170,7 +170,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o principal ingrediente do guacamole?",
     "options": [
       "Abacate",
@@ -184,7 +184,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Difícil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual animal é conhecido por mudar de cor para se camuflar?",
     "options": [
       "Camaleão",
@@ -198,7 +198,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "EM",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Em qual continente fica o Japão?",
     "options": [
       "Europa",
@@ -212,7 +212,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome dado ao medo de lugares fechados?",
     "options": [
       "Acrofobia",
@@ -226,7 +226,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o resultado de 9 ao quadrado?",
     "options": [
       "18",
@@ -240,7 +240,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes alimentos é produzido pelas abelhas?",
     "options": [
       "Leite",
@@ -254,7 +254,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da camada de gases que envolve a Terra?",
     "options": [
       "Litosfera",
@@ -268,7 +268,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUEM",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Quem pintou a Mona Lisa?",
     "options": [
       "Michelangelo",
@@ -282,7 +282,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes países é conhecido pelos moinhos de vento e tulipas?",
     "options": [
       "Holanda",
@@ -296,7 +296,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do aparelho usado para medir terremotos?",
     "options": [
       "Anemômetro",
@@ -310,7 +310,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é a capital de Portugal?",
     "options": [
       "Porto",
@@ -324,7 +324,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o animal símbolo da WWF?",
     "options": [
       "Urso-polar",
@@ -338,7 +338,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do fenômeno em que a Lua fica entre a Terra e o Sol?",
     "options": [
       "Eclipse lunar",
@@ -352,7 +352,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é a capital do estado de Pernambuco?",
     "options": [
       "Natal",
@@ -366,7 +366,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Difícil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da estrutura que permite aos peixes respirar na água?",
     "options": [
       "Pulmões",
@@ -380,7 +380,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes gêneros literários costuma contar histórias de mistério e investigação?",
     "options": [
       "Suspense policial",
@@ -394,7 +394,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é a fórmula química da água?",
     "options": [
       "CO2",
@@ -408,7 +408,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da famosa torre inclinada localizada na Itália?",
     "options": [
       "Torre Eiffel",
@@ -422,7 +422,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o maior deserto quente do mundo?",
     "options": [
       "Deserto de Gobi",
@@ -436,7 +436,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "EM",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Em qual modalidade olímpica se compete na trave de equilíbrio?",
     "options": [
       "Ginástica artística",
@@ -450,7 +450,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da galáxia onde está o Sistema Solar?",
     "options": [
       "Andrômeda",
@@ -464,7 +464,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o principal gás presente no ar da atmosfera terrestre?",
     "options": [
       "Oxigênio",
@@ -478,7 +478,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual país presenteou os Estados Unidos com a Estátua da Liberdade?",
     "options": [
       "Reino Unido",
@@ -492,7 +492,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é a capital do Canadá?",
     "options": [
       "Toronto",
@@ -506,7 +506,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual parte da planta absorve água e sais minerais do solo?",
     "options": [
       "Flor",
@@ -520,7 +520,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes animais é um marsupial?",
     "options": [
       "Leão",
@@ -534,7 +534,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da ciência que estuda os fósseis?",
     "options": [
       "Astronomia",
@@ -548,7 +548,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Difícil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o ponto cardeal oposto ao oeste?",
     "options": [
       "Norte",
@@ -562,7 +562,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "EM",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Em qual país fica a cidade de Marrakech?",
     "options": [
       "Marrocos",
@@ -576,7 +576,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da famosa escola de magia frequentada por Harry Potter?",
     "options": [
       "Nárnia",
@@ -590,7 +590,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual personagem da mitologia grega tinha serpentes no lugar dos cabelos?",
     "options": [
       "Afrodite",
@@ -604,7 +604,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é a unidade usada para medir a intensidade da corrente elétrica?",
     "options": [
       "Volt",
@@ -618,7 +618,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do processo de passagem do estado sólido diretamente para o gasoso?",
     "options": [
       "Fusão",
@@ -632,7 +632,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes países tem como capital Reykjavik?",
     "options": [
       "Noruega",
@@ -646,7 +646,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do osso que protege o cérebro?",
     "options": [
       "Fêmur",
@@ -660,7 +660,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da competição internacional de clubes de futebol organizada pela UEFA?",
     "options": [
       "Libertadores",
@@ -674,7 +674,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do cientista associado à teoria da relatividade?",
     "options": [
       "Isaac Newton",
@@ -688,7 +688,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da região do Brasil conhecida pela produção de vinho na Serra Gaúcha?",
     "options": [
       "Vale dos Vinhedos",
@@ -702,7 +702,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é a capital da Coreia do Sul?",
     "options": [
       "Busan",
@@ -716,7 +716,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do triângulo que tem os três lados iguais?",
     "options": [
       "Escaleno",
@@ -730,7 +730,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Difícil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes animais é famoso por construir represas?",
     "options": [
       "Lontra",
@@ -744,7 +744,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do movimento da Terra ao redor do próprio eixo?",
     "options": [
       "Translação",
@@ -758,7 +758,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do primeiro livro da saga 'O Senhor dos Anéis'?",
     "options": [
       "As Duas Torres",
@@ -772,7 +772,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do maior satélite natural de Saturno?",
     "options": [
       "Europa",
@@ -786,7 +786,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual país tem a cidade de Barcelona?",
     "options": [
       "Portugal",
@@ -800,7 +800,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é a principal função das hemácias no sangue?",
     "options": [
       "Combater vírus",
@@ -814,7 +814,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do instrumento usado para observar objetos muito pequenos?",
     "options": [
       "Telescópio",
@@ -828,7 +828,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é a capital do estado do Ceará?",
     "options": [
       "Teresina",
@@ -842,7 +842,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do estilo arquitetônico associado a arcos ogivais e grandes vitrais?",
     "options": [
       "Gótico",
@@ -856,7 +856,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes números é primo?",
     "options": [
       "21",
@@ -870,7 +870,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do cientista que formulou as leis do movimento e da gravitação universal?",
     "options": [
       "Charles Darwin",
@@ -884,7 +884,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do bioma brasileiro conhecido por árvores retorcidas e estação seca bem definida?",
     "options": [
       "Pampa",
@@ -898,7 +898,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da arte japonesa de dobrar papel?",
     "options": [
       "Ikebana",
@@ -912,7 +912,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Difícil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual destes países é atravessado pela Cordilheira dos Andes?",
     "options": [
       "Chile",
@@ -926,7 +926,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da escala usada para medir a acidez de uma solução?",
     "options": [
       "Escala Richter",
@@ -940,7 +940,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da técnica de pintura feita com pequenos pontos de cor?",
     "options": [
       "Pontilhismo",
@@ -954,7 +954,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Fácil",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome da camada da Terra localizada entre a crosta e o núcleo?",
     "options": [
       "Manto",
@@ -968,7 +968,7 @@ const QUESTIONS = [
   {
     "type": "normal",
     "difficulty": "Média",
-    "category": "QUAL",
+    "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é o nome do famoso detetive criado por Arthur Conan Doyle?",
     "options": [
       "Hercule Poirot",
