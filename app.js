@@ -772,20 +772,6 @@ const QUESTIONS = [
   },
   {
     "type": "normal",
-    "difficulty": "Média",
-    "category": "CONHECIMENTOS GERAIS",
-    "question": "Qual é a capital da Islândia?",
-    "options": [
-      "Oslo",
-      "Reykjavík",
-      "Helsinque",
-      "Tallinn"
-    ],
-    "answer": 1,
-    "explanation": "Reykjavík é a capital islandesa."
-  },
-  {
-    "type": "normal",
     "difficulty": "Difícil",
     "category": "CONHECIMENTOS GERAIS",
     "question": "Qual é a parte do olho responsável por controlar a quantidade de luz que entra?",
