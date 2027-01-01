@@ -1458,6 +1458,146 @@ const QUESTIONS = [
     "explanation": "Alysa Liu foi destacada na lista global de tendências do TikTok em 2026.",
     "source": "Fonte editorial • TIKTOK • 2026",
     "url": "https://newsroom.tiktok.com/tiktok-revela-as-tendncias-e-os-momentos-que-marcaram-2026-no-brasil-e-no-mundo?lang=pt-BR"
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES",
+    "question": "No filme 'Procurando Nemo', que tipo de peixe é Nemo?",
+    "options": [
+      "Peixe-palhaço",
+      "Peixe-leão",
+      "Peixe-espada",
+      "Baiacu"
+    ],
+    "answer": 0,
+    "explanation": "Nemo é um peixe-palhaço, da espécie conhecida como Amphiprion ocellaris."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES",
+    "question": "Qual é o nome do reino onde se passa boa parte da história de 'Frozen'?",
+    "options": [
+      "Arendelle",
+      "Nárnia",
+      "Corona",
+      "Wakanda"
+    ],
+    "answer": 0,
+    "explanation": "Arendelle é o reino fictício governado por Elsa e Anna."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES",
+    "question": "Em 'Matrix', qual pílula Neo escolhe tomar?",
+    "options": [
+      "A azul",
+      "A vermelha",
+      "A verde",
+      "A amarela"
+    ],
+    "answer": 1,
+    "explanation": "Neo escolhe a pílula vermelha para descobrir a verdade sobre a Matrix."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES",
+    "question": "Qual é o nome do ogro protagonista da franquia 'Shrek'?",
+    "options": [
+      "Burro",
+      "Shrek",
+      "Fiona",
+      "Lord Farquaad"
+    ],
+    "answer": 1,
+    "explanation": "Shrek é o ogro que protagoniza a franquia de animação."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES",
+    "question": "Quem dirigiu o filme 'Titanic', lançado em 1997?",
+    "options": [
+      "Steven Spielberg",
+      "James Cameron",
+      "Christopher Nolan",
+      "Ridley Scott"
+    ],
+    "answer": 1,
+    "explanation": "James Cameron escreveu e dirigiu o sucesso cinematográfico Titanic."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES",
+    "question": "Em 'Harry Potter', qual é o nome da coruja de Harry?",
+    "options": [
+      "Edwiges",
+      "Fawkes",
+      "Bicuço",
+      "Perebas"
+    ],
+    "answer": 0,
+    "explanation": "Edwiges é a coruja-das-neves que acompanha Harry Potter."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES",
+    "question": "Qual ator interpreta Jack Sparrow em 'Piratas do Caribe'?",
+    "options": [
+      "Orlando Bloom",
+      "Javier Bardem",
+      "Johnny Depp",
+      "Brad Pitt"
+    ],
+    "answer": 2,
+    "explanation": "Johnny Depp interpreta o capitão Jack Sparrow na franquia."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Média",
+    "category": "FILMES",
+    "question": "No universo Marvel, qual é o nome do martelo de Thor?",
+    "options": [
+      "Stormbreaker",
+      "Mjölnir",
+      "Gungnir",
+      "Excalibur"
+    ],
+    "answer": 1,
+    "explanation": "Mjölnir é o martelo mágico associado a Thor."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Fácil",
+    "category": "FILMES",
+    "question": "Qual personagem diz 'Ao infinito e além!' em 'Toy Story'?",
+    "options": [
+      "Woody",
+      "Sr. Cabeça de Batata",
+      "Buzz Lightyear",
+      "Rex"
+    ],
+    "answer": 2,
+    "explanation": "A frase marcante é dita pelo patrulheiro espacial Buzz Lightyear."
+  },
+  {
+    "type": "normal",
+    "difficulty": "Difícil",
+    "category": "FILMES",
+    "question": "Qual foi o primeiro longa-metragem de animação lançado pelos estúdios Disney?",
+    "options": [
+      "Pinóquio",
+      "Fantasia",
+      "Branca de Neve e os Sete Anões",
+      "Dumbo"
+    ],
+    "answer": 2,
+    "explanation": "Branca de Neve e os Sete Anões estreou em 1937 e foi o primeiro longa-metragem animado da Disney."
   }
 ];
 
